@@ -616,7 +616,7 @@ tests = [
 pre-commit = ">=3.11"
 
 [package.metadata]
-requires-dist = [{ name = "attrs", specifier = ">=19.2" }]
+requires-dist = [{ name = "attrs", specifier = ">=20.1.0" }]
 
 [package.metadata.requires-dev]
 docs = [
