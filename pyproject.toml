@@ -55,7 +55,7 @@ Documentation = "https://pyguitarpro.readthedocs.io/"
 
 [build-system]
 build-backend = "uv_build"
-requires = ["uv_build>=0.11.7,<0.12"]
+requires = ["uv_build>=0.13.13,<0.14"]
 
 [tool.uv.build-backend]
 module-name = "guitarpro"
